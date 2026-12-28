@@ -1,0 +1,37 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+# Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP)
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+title: "Hexagon water glue: water between hexagons as interstitial coupling, a classical toy with breaks kept"
+type: software
+authors:
+  - family-names: "Brisson"
+    given-names: "Jean-François"
+    orcid: "https://orcid.org/0009-0000-9778-5374"
+    affiliation: "Spark AI NLP, Fredericton, New Brunswick, Canada"
+version: 1.0.0
+date-released: 2026-12-28
+license: AGPL-3.0-only
+abstract: >-
+  Classical toy simulation only: three stacked hexagonal sheets
+  (37 Kuramoto cells each, D6 geometry) with (+,-,+) layer sign
+  inversion, coupled only through interstitial glue edges between
+  hexagons. The glue transforms the coupling lag by a refractive
+  index knob (water label n=1.33), edge direction, thickness, and
+  layer sign, at equal coupling budget in every arm. Preregistered
+  claims with sham, scrambled, air, direct, and untransformed-lag
+  controls; measured 8/10 on two paired seed sets, breaks kept
+  (water is not the optimum; inversion is not recovered). Water
+  inside mirrors previously measured 4/10; moving water between
+  hexagons doubled it. No claim about nature, gravity, quantum
+  mechanics, brains, or consciousness. Zero external replication.
+  No DOI yet.
+keywords:
+  - "kuramoto"
+  - "hexagon"
+  - "interstitial coupling"
+  - "classical toy"
+  - "preregistration"
+  - "negative results"
+  - "synthetic"
+  - "python"
