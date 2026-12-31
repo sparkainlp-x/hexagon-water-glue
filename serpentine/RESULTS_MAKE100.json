@@ -1,0 +1,345 @@
+{
+  "learned_frac": 0.75,
+  "spaced": [
+    0.9,
+    1.0,
+    1.1
+  ],
+  "analytic": {
+    "ppv_rare": 0.08264462809917349,
+    "ppv_common": 0.8256880733944953,
+    "calib": [
+      0.2974874593391877,
+      0.21203122647268255,
+      0.17328110166364402
+    ],
+    "frag_contig": 0.7110544377457474,
+    "frag_strided": 0.7066353217425224,
+    "byz_mean_err": 0.4287020575213356,
+    "byz_median_err": 0.04176670704984492,
+    "order_delta": 4.440892098500626e-16,
+    "gate": 0,
+    "maxdeg": 6,
+    "gated_frac2": 0.0,
+    "n_e2": 138,
+    "n_e3": 96
+  },
+  "G": {
+    "arms": {
+      "detour50": {
+        "fidelity": 0.8915527885294843,
+        "diversity": 0.8272953060311621
+      },
+      "detour75": {
+        "fidelity": 0.8955985001746343,
+        "diversity": 0.8374066063512584
+      },
+      "detour3_50": {
+        "fidelity": 0.8989288723829636,
+        "diversity": 0.8233179651760394
+      },
+      "mix23": {
+        "fidelity": 0.9016746742479409,
+        "diversity": 0.8306226822129785
+      },
+      "learned_frac": {
+        "fidelity": 0.8955985001746343,
+        "diversity": 0.8374066063512584
+      },
+      "adaptive_frac": {
+        "fidelity": 0.8918952102518639,
+        "diversity": 0.8276101041224425
+      },
+      "gated_detour": {
+        "fidelity": 0.7825449165007239,
+        "diversity": 0.7641940774793621
+      },
+      "tailored_frac": {
+        "fidelity": 0.8905268464806037,
+        "diversity": 0.8310285885844728
+      },
+      "shuffled_need": {
+        "fidelity": 0.8906299802321658,
+        "diversity": 0.8293656857378582
+      },
+      "specialist_frac": {
+        "fidelity": 0.894336900939732,
+        "diversity": 0.834855158396129
+      },
+      "uniform667": {
+        "fidelity": 0.8950350341987547,
+        "diversity": 0.8322374882968638
+      },
+      "generalist_eval": {
+        "fidelity": 0.649860657543266,
+        "diversity": 0.8426654495249872
+      },
+      "mirror_blind": {
+        "fidelity": 0.8475161610491531,
+        "diversity": 0.8717488448051163
+      },
+      "mirror_learned": {
+        "fidelity": 0.8915252137029626,
+        "diversity": 0.8307181714871087
+      },
+      "anchor_rigid": {
+        "fidelity": 0.8915527885294843,
+        "diversity": 0.8272953060311621
+      },
+      "anchor_adaptive": {
+        "fidelity": 0.9342270861073689,
+        "diversity": 0.8789343122063801
+      },
+      "frame_anchor": {
+        "fidelity": 0.8840631590042722,
+        "diversity": 0.8154131809773644
+      },
+      "vargeo_schedule": {
+        "fidelity": 0.8915949974617072,
+        "diversity": 0.8272953548219466
+      },
+      "overshoot_schedule": {
+        "fidelity": 0.6895535315542713,
+        "diversity": 0.9419824489689981
+      },
+      "spaced_scales": {
+        "fidelity": 0.8913726295180953,
+        "diversity": 0.8272953060311621
+      },
+      "uniform_scales": {
+        "fidelity": 0.8908255439039463,
+        "diversity": 0.8267066178530129
+      },
+      "silence_reset": {
+        "fidelity": 0.7321845385907391,
+        "diversity": 0.7620118993934768
+      },
+      "elastic_resonance": {
+        "fidelity": 0.8937464570429454,
+        "diversity": 0.8349771227653671
+      },
+      "off_resonance": {
+        "fidelity": 0.9032866266476911,
+        "diversity": 0.8540785605862322
+      },
+      "kai_periodic": {
+        "fidelity": 0.892589098143663,
+        "diversity": 0.8289641280172186
+      },
+      "kai_wrong": {
+        "fidelity": 0.8918511503541253,
+        "diversity": 0.8265671314472574
+      },
+      "cern_gated": {
+        "fidelity": 0.9238206805041015,
+        "diversity": 0.8511882525113585
+      },
+      "cern_ungated": {
+        "fidelity": 0.7589635783324138,
+        "diversity": 0.5371224663457379
+      },
+      "n_1.0": {
+        "fidelity": 0.9145333518306882,
+        "diversity": 0.8022849427108654
+      },
+      "n_1.33": {
+        "fidelity": 0.8915527885294843,
+        "diversity": 0.8272953060311621
+      },
+      "n_1.5": {
+        "fidelity": 0.8716950963258161,
+        "diversity": 0.845273486316202
+      },
+      "n_2.0": {
+        "fidelity": 0.793651454490885,
+        "diversity": 0.9027869671939385
+      },
+      "combo_all": {
+        "fidelity": 0.5274329911080444,
+        "diversity": 0.9219424409993504
+      }
+    },
+    "claims": {
+      "M01_detour3": false,
+      "M02_mix23": true,
+      "M03_learned_frac": false,
+      "M04_adaptive_frac": false,
+      "M05_gated": false,
+      "M06_tailored": false,
+      "M07_specialist_frac": false,
+      "M08_specialist_generalist": true,
+      "M09_mirror_learned": true,
+      "M10_anchor_adaptive": true,
+      "M11_frame": false,
+      "M12_vargeo": false,
+      "M13_overshoot": true,
+      "M14_spaced": false,
+      "M15_silence": false,
+      "M16_resonance": false,
+      "M17_kai": false,
+      "M18_cern_gated": true,
+      "M19_refraction": false,
+      "M20_combo": false
+    },
+    "best_n": 1.0
+  },
+  "H": {
+    "arms": {
+      "detour50": {
+        "fidelity": 0.8917916893538707,
+        "diversity": 0.82872753909
+      },
+      "detour75": {
+        "fidelity": 0.8967266673688292,
+        "diversity": 0.8379440174894823
+      },
+      "detour3_50": {
+        "fidelity": 0.8994496349573213,
+        "diversity": 0.8235895737653967
+      },
+      "mix23": {
+        "fidelity": 0.9023406761009685,
+        "diversity": 0.8318827280789874
+      },
+      "learned_frac": {
+        "fidelity": 0.8967266673688292,
+        "diversity": 0.8379440174894823
+      },
+      "adaptive_frac": {
+        "fidelity": 0.8919786056543927,
+        "diversity": 0.8301841594604287
+      },
+      "gated_detour": {
+        "fidelity": 0.7757008770141213,
+        "diversity": 0.7693503405086066
+      },
+      "tailored_frac": {
+        "fidelity": 0.8906552397600177,
+        "diversity": 0.8321303117159432
+      },
+      "shuffled_need": {
+        "fidelity": 0.8902191097748697,
+        "diversity": 0.8323029811279883
+      },
+      "specialist_frac": {
+        "fidelity": 0.8949173189703686,
+        "diversity": 0.8342854614400176
+      },
+      "uniform667": {
+        "fidelity": 0.8957761253357899,
+        "diversity": 0.8339724002297226
+      },
+      "generalist_eval": {
+        "fidelity": 0.6472296375222337,
+        "diversity": 0.8447196516078193
+      },
+      "mirror_blind": {
+        "fidelity": 0.828281490150258,
+        "diversity": 0.8658832253578705
+      },
+      "mirror_learned": {
+        "fidelity": 0.8917334086395868,
+        "diversity": 0.8298795109869485
+      },
+      "anchor_rigid": {
+        "fidelity": 0.8917916893538707,
+        "diversity": 0.82872753909
+      },
+      "anchor_adaptive": {
+        "fidelity": 0.9393341182401449,
+        "diversity": 0.8771286904433825
+      },
+      "frame_anchor": {
+        "fidelity": 0.8853057318353588,
+        "diversity": 0.8213442082632857
+      },
+      "vargeo_schedule": {
+        "fidelity": 0.8918514994605602,
+        "diversity": 0.8290917149400256
+      },
+      "overshoot_schedule": {
+        "fidelity": 0.6916914275782132,
+        "diversity": 0.9381861367240045
+      },
+      "spaced_scales": {
+        "fidelity": 0.8916079292973733,
+        "diversity": 0.8286801964246182
+      },
+      "uniform_scales": {
+        "fidelity": 0.8910498519958472,
+        "diversity": 0.8283196854928618
+      },
+      "silence_reset": {
+        "fidelity": 0.7340987971863682,
+        "diversity": 0.7515871137673945
+      },
+      "elastic_resonance": {
+        "fidelity": 0.8937139817087515,
+        "diversity": 0.839291475008901
+      },
+      "off_resonance": {
+        "fidelity": 0.9035644600796198,
+        "diversity": 0.8565826186859602
+      },
+      "kai_periodic": {
+        "fidelity": 0.8929956570501631,
+        "diversity": 0.829818164596479
+      },
+      "kai_wrong": {
+        "fidelity": 0.8922160108463515,
+        "diversity": 0.8265996178981534
+      },
+      "cern_gated": {
+        "fidelity": 0.9246577926898667,
+        "diversity": 0.8536365088262987
+      },
+      "cern_ungated": {
+        "fidelity": 0.76141535403686,
+        "diversity": 0.5517590871367067
+      },
+      "n_1.0": {
+        "fidelity": 0.922669029709256,
+        "diversity": 0.8010288153205227
+      },
+      "n_1.33": {
+        "fidelity": 0.8917916893538707,
+        "diversity": 0.82872753909
+      },
+      "n_1.5": {
+        "fidelity": 0.8718910747719775,
+        "diversity": 0.8461719452152046
+      },
+      "n_2.0": {
+        "fidelity": 0.7931291023830307,
+        "diversity": 0.9027393235526058
+      },
+      "combo_all": {
+        "fidelity": 0.5182586807752781,
+        "diversity": 0.9304838961155235
+      }
+    },
+    "claims": {
+      "M01_detour3": false,
+      "M02_mix23": true,
+      "M03_learned_frac": false,
+      "M04_adaptive_frac": false,
+      "M05_gated": false,
+      "M06_tailored": false,
+      "M07_specialist_frac": false,
+      "M08_specialist_generalist": true,
+      "M09_mirror_learned": true,
+      "M10_anchor_adaptive": true,
+      "M11_frame": false,
+      "M12_vargeo": false,
+      "M13_overshoot": true,
+      "M14_spaced": false,
+      "M15_silence": false,
+      "M16_resonance": false,
+      "M17_kai": false,
+      "M18_cern_gated": true,
+      "M19_refraction": false,
+      "M20_combo": false
+    },
+    "best_n": 1.0
+  }
+}

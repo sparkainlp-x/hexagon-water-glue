@@ -1,0 +1,68 @@
+{
+  "C": {
+    "arms": {
+      "straight": {
+        "fidelity": 0.807066150464898,
+        "diversity": 0.8018943741815694
+      },
+      "thick": {
+        "fidelity": 0.8607183507153734,
+        "diversity": 0.7999155878198039
+      },
+      "alt_bend": {
+        "fidelity": 0.8607144864019223
+      },
+      "distributed": {
+        "fidelity": 0.8603486951446644
+      },
+      "elastic_neg": {
+        "fidelity": 0.8568149593034546,
+        "diversity": 0.8142936768291439
+      },
+      "detour2": {
+        "fidelity": 0.8904623562756782
+      }
+    },
+    "claims": {
+      "R1_alt_bend": false,
+      "R2_distributed": false,
+      "R3_elastic_neg": false,
+      "R4_detour2": true,
+      "R5_best_beats_straight": true,
+      "R6_gate_zero": true
+    }
+  },
+  "D": {
+    "arms": {
+      "straight": {
+        "fidelity": 0.8037306420045378,
+        "diversity": 0.8145994364887429
+      },
+      "thick": {
+        "fidelity": 0.8620396799526425,
+        "diversity": 0.8084664212633536
+      },
+      "alt_bend": {
+        "fidelity": 0.8623709830938644
+      },
+      "distributed": {
+        "fidelity": 0.861665842365999
+      },
+      "elastic_neg": {
+        "fidelity": 0.8525394216166122,
+        "diversity": 0.8189541357869989
+      },
+      "detour2": {
+        "fidelity": 0.8922916907052454
+      }
+    },
+    "claims": {
+      "R1_alt_bend": false,
+      "R2_distributed": false,
+      "R3_elastic_neg": false,
+      "R4_detour2": true,
+      "R5_best_beats_straight": true,
+      "R6_gate_zero": true
+    }
+  }
+}

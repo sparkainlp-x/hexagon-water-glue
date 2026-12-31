@@ -1,0 +1,102 @@
+{
+  "E": {
+    "arms": {
+      "thick": {
+        "fidelity": 0.8566267017710679,
+        "diversity": 0.8075740944438072
+      },
+      "detour25": {
+        "fidelity": 0.8780883847534655,
+        "diversity": 0.819187254701267
+      },
+      "detour50": {
+        "fidelity": 0.8893656623741903,
+        "diversity": 0.8279761706393685
+      },
+      "detour75": {
+        "fidelity": 0.8941154483767759,
+        "diversity": 0.8355513319454684
+      },
+      "detour100": {
+        "fidelity": 0.8648997480857876,
+        "diversity": 0.8688858178483687
+      },
+      "scrambled": {
+        "fidelity": 0.6909173952824392,
+        "diversity": 0.7003608534492742
+      },
+      "path26": {
+        "fidelity": 0.6856368421087817,
+        "diversity": 0.9398654685598558
+      },
+      "anchor_off": {
+        "fidelity": 0.8845156047027748,
+        "diversity": 0.8429280870677152
+      },
+      "allplus": {
+        "fidelity": 0.9560323530463835,
+        "diversity": 0.8493489878916847
+      }
+    },
+    "claims": {
+      "D1_replicate": true,
+      "D2_geometry_specific": true,
+      "D3_interior_frac": true,
+      "D4_overshoot": true,
+      "D5_anchor": false,
+      "D6_inversion_cost": true,
+      "D7_diversity": true,
+      "D8_gate_zero": true
+    }
+  },
+  "F": {
+    "arms": {
+      "thick": {
+        "fidelity": 0.8613740986508066,
+        "diversity": 0.8040707345912227
+      },
+      "detour25": {
+        "fidelity": 0.8811116297152171,
+        "diversity": 0.8193191381685208
+      },
+      "detour50": {
+        "fidelity": 0.8919271467108391,
+        "diversity": 0.8294288560005472
+      },
+      "detour75": {
+        "fidelity": 0.8968157601845785,
+        "diversity": 0.8361451771201152
+      },
+      "detour100": {
+        "fidelity": 0.8733765040330532,
+        "diversity": 0.8592834719311282
+      },
+      "scrambled": {
+        "fidelity": 0.700728043001335,
+        "diversity": 0.672377815119541
+      },
+      "path26": {
+        "fidelity": 0.694626283430234,
+        "diversity": 0.939987105738741
+      },
+      "anchor_off": {
+        "fidelity": 0.8888386391173891,
+        "diversity": 0.8335527786348146
+      },
+      "allplus": {
+        "fidelity": 0.9570887477598149,
+        "diversity": 0.8492430123846486
+      }
+    },
+    "claims": {
+      "D1_replicate": true,
+      "D2_geometry_specific": true,
+      "D3_interior_frac": true,
+      "D4_overshoot": true,
+      "D5_anchor": false,
+      "D6_inversion_cost": true,
+      "D7_diversity": true,
+      "D8_gate_zero": true
+    }
+  }
+}

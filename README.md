@@ -3,86 +3,41 @@
 
 # Hexagon Water Glue
 
-Water between hexagons works like glue: it holds the pieces
-together without erasing who each piece is.
+Water between hexagons works like glue: it holds the pieces together without erasing who each piece is. A winding detour path between hexagons holds identity even better than a straight one.
 
 ## What this is
 
-A classical toy simulation. Three stacked hexagonal sheets
-(37 cells each, D6 geometry) of Kuramoto phases, with layer
-signs (+, -, +). Neighbour cells do not couple directly:
-coupling passes only through interstitial "glue" edges between
-hexagons. The glue transforms the coupling lag by a refractive
-index knob `n`, the edge direction, the glue thickness, and the
-layer sign. "Water" is the label for `n = 1.33`; "gravity-proxy"
-is a label for a weak pull toward each cell's home pattern.
-These are mathematical knobs, defined exactly in
-[PREREG_V7.md](PREREG_V7.md), frozen before the first run.
+A classical toy simulation. Three stacked hexagonal sheets (37 cells each, D6 geometry) of Kuramoto phases, with layer signs (+, -, +). Neighbour cells do not couple directly: coupling passes only through interstitial "glue" edges between hexagons. The glue transforms the coupling lag by a refractive index knob `n`, the edge direction, the glue thickness, and the layer sign. "Water" is the label for `n = 1.33`; "gravity-proxy" is a label for a weak pull toward each cell's home pattern. These are mathematical knobs, defined exactly in [PREREG_V7.md](PREREG_V7.md), frozen before the first run.
 
-Honest predecessor line: water *inside* mirrors measured 4/10;
-moving the water *between* hexagons doubled it to 8/10.
+## V7 measured results (preregistered, breaks kept)
 
-## Measured results (preregistered, breaks kept)
+Score: **8/10 + 8/10** on two paired seed sets, equal coupling budget. Water glue fidelity **0.774 / 0.779** vs direct coupling 0.523 / 0.569, air glue 0.693 / 0.712, sham 0.205 / 0.218. Diversity 0.825 — it sticks, it does not erase. Identity+consent gate delta exactly 0; the fidelity metric never gates.
 
-Score: **8/10 + 8/10** on two paired seed sets (2000-2063 and
-fresh-seed audit 3000-3063), equal coupling budget K = 2.4 in
-every arm, controls included. Fidelity F, V7 set / audit set:
+Breaks kept: **water is not the optimum** — thick glue (0.852) and detuned glue n=2.00 (0.863) beat water (0.774). **Inversion is not recovered** — all-plus (0.991) still crushes the (+, -, +) stack (0.774).
 
-| Arm | F (V7) | F (audit) |
-|---|---|---|
-| Water glue, lag transformed | **0.774** | **0.779** |
-| Direct coupling, no glue | 0.523 | 0.569 |
-| Air glue (n = 1.00) | 0.693 | 0.712 |
-| Scrambled glue geometry | 0.689 | 0.689 |
-| Lag not transformed | 0.688 | 0.690 |
-| Sham glue (random phase) | 0.205 | 0.218 |
-| All-plus (+,+,+), no inversion | 0.991 | 0.990 |
-| Thick glue (thickness 1.8) | 0.852 | 0.848 |
-| Detuned glue (n = 2.00) | 0.863 | 0.856 |
-| Pi-trap glue (lag = pi) | 0.084 | 0.086 |
+## Serpentine detour + make-100 (2026-12-31, in `serpentine/`)
 
-Water glue diversity: **0.825** — it sticks, it does not erase.
-Transforming the lag sign with the layer is a real repair:
-0.774 vs 0.688 untransformed. The identity+consent gate delta
-is exactly 0; the fidelity metric never gates.
+Serpentine path length alone equals thick glue (0.862/0.858) — **dropped** as a new mechanism; elasticity slightly hurts (0.858/0.857). **Detour routing is the measured gain:** routing half the coupling budget through 2-step detour cells reaches 0.889-0.892, beating thick-equivalent by +0.028 to +0.031 on four fresh seed sets and scrambled detour geometry by ~0.19. Interior fraction optimum near 0.75 (0.894/0.897); overshoot breaks it.
 
-Disclosed geometry: the lag constant is set so water
-(n = 1.33) makes the glue lag exactly match the home gradient.
-"Water glue helps" can only mean "the lag multiplier moves the
-coupling toward match", never a free benefit.
+Make-100 (all previous mechanisms rechecked): **6/20 + 6/20** strict bars, repair **8/12 + 8/12**, deep ablation **7/8 + 7/8**, breaks kept. Biggest law: **specialist separation** — layer coupling hurts monotonically (detour 0.892 → reduced coupling 0.924 → no layer coupling 0.953 → no coupling + path 1.1 = **0.990/0.989**, toy-internal ceiling). Lag-product optimum n×path ≈ 1.46; mix of 2-step+3-step detours 0.900-0.902; mirror-learned offset 0.892 vs blind 0.828-0.848. Dropped: identity-gated detour as defined, bent detour, tailored need, kai periodic, variable-geometry schedule, phonetic/music spacing, silence reset, elastic resonance.
 
-## Breaks kept (2 of 10 claims)
-
-- **Water is not the optimum.** Thick glue (0.852) and detuned
-  glue at n = 2.00 (0.863) beat water glue (0.774). The best lag
-  in this inverted stack sits beyond water match. Claim G6
-  (interior optimum at water) broke on both seed sets.
-- **Inversion is not recovered.** All-plus (0.991) still crushes
-  the (+, -, +) inversion stack (0.774), gap 0.217. Transforming
-  the glue lag fixed within-sheet coupling; the inversion cost
-  lives between sheets. Claim G7 broke on both seed sets.
-
-No parameter retuning after seeing results. Any next version
-needs a new preregistration and fresh seeds.
+Scores: base **16/20 + 18/20**, repair **3/6 + 3/6**, deep **7/8 + 7/8**, tests 5/5. See [serpentine/SUMMARY.md](serpentine/SUMMARY.md) and [serpentine/SUMMARY_MAKE100.md](serpentine/SUMMARY_MAKE100.md), preregs frozen before each run.
 
 ## Honest limits
 
-Classical toy simulation only. No claim about nature, gravity,
-quantum mechanics, brains, consciousness, or living systems.
-Zero external replication — that is the bottleneck, stated
-plainly. No DOI yet.
+Classical toy simulation only. No claim about nature, bees, water, light, gravity, quantum mechanics, brains, consciousness, or living systems. Zero external replication — that is the bottleneck, stated plainly. No DOI yet for this version.
 
 ## Run it
 
 ```bash
-python3 run_all.py          # both seed sets, writes RESULTS_V7.json
-python3 -m pytest tests/    # 8 tests
+python3 run_all.py                 # V7 both seed sets
+python3 -m pytest tests/           # V7 tests
+python3 serpentine/run_all.py      # serpentine + make-100
+python3 -m pytest serpentine/tests/
 ```
 
-Requires Python 3 and NumPy. Deterministic: paired seeds,
-same result every run.
+Requires Python 3 and NumPy. Deterministic: paired seeds, same result every run.
 
 ## Licence
 
-AGPL-3.0-only. Copyright (c) 2026 Jean-Francois Brisson
-(Spark AI NLP). See [LICENSE](LICENSE).
+AGPL-3.0-only. Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP). See [LICENSE](LICENSE).

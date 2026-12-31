@@ -1,0 +1,246 @@
+{
+  "frag": [
+    0.6376522214752199,
+    0.6417702170944676
+  ],
+  "I": {
+    "arms": {
+      "detour50": {
+        "fidelity": 0.8898272620170169,
+        "phase_fidelity": 0.8823590700844026,
+        "diversity": 0.8286836426353428
+      },
+      "bent_gated": {
+        "fidelity": 0.7785698988283544,
+        "phase_fidelity": 0.7661702737096248,
+        "diversity": 0.7517799504624081
+      },
+      "bent_ungated": {
+        "fidelity": 0.8742908456057037,
+        "phase_fidelity": 0.8661596991708349,
+        "diversity": 0.8211433285221403
+      },
+      "lc0": {
+        "fidelity": 0.9530027838931086,
+        "phase_fidelity": 0.9446469061068274,
+        "diversity": 0.8549962709044957
+      },
+      "lc015": {
+        "fidelity": 0.9377053613295356,
+        "phase_fidelity": 0.92959441131873,
+        "diversity": 0.8566276672654424
+      },
+      "lc03": {
+        "fidelity": 0.9221503848273235,
+        "phase_fidelity": 0.9143250340668359,
+        "diversity": 0.852790876449264
+      },
+      "path0.9": {
+        "fidelity": 0.9110698092369466,
+        "phase_fidelity": 0.8435220100082947,
+        "diversity": 0.7963343456260163
+      },
+      "path1.1": {
+        "fidelity": 0.9235156407853182,
+        "phase_fidelity": 0.9063108443421146,
+        "diversity": 0.7991059377412006
+      },
+      "path1.3": {
+        "fidelity": 0.9078652557420319,
+        "phase_fidelity": 0.8992760816888644,
+        "diversity": 0.8127310944052641
+      },
+      "n1_p15": {
+        "fidelity": 0.9213480914891197,
+        "phase_fidelity": 0.9075670679438816,
+        "diversity": 0.7997263918894697
+      },
+      "n133_p1128": {
+        "fidelity": 0.921334237468247,
+        "phase_fidelity": 0.9075673740891422,
+        "diversity": 0.7997263918894697
+      },
+      "anchor_rigid": {
+        "fidelity": 0.8898272620170169,
+        "phase_fidelity": 0.6196516960587203,
+        "diversity": 0.8286836426353428
+      },
+      "anchor_adaptive": {
+        "fidelity": 0.9342852807517157,
+        "phase_fidelity": 0.920485903028464,
+        "diversity": 0.88118812628377
+      },
+      "mod0.5": {
+        "fidelity": 0.8836205954445691,
+        "phase_fidelity": 0.8755998300666769,
+        "diversity": 0.8242116949205576
+      },
+      "mod1.0": {
+        "fidelity": 0.8790594346237005,
+        "phase_fidelity": 0.8714249894933888,
+        "diversity": 0.8195231793761875
+      },
+      "mod2.7": {
+        "fidelity": 0.8928181690541057,
+        "phase_fidelity": 0.8851611430944917,
+        "diversity": 0.8396738705527775
+      },
+      "mod5.0": {
+        "fidelity": 0.8808743383421943,
+        "phase_fidelity": 0.8735740916877451,
+        "diversity": 0.813750064117054
+      },
+      "mix23": {
+        "fidelity": 0.9005955300675523,
+        "phase_fidelity": 0.89417176356256,
+        "diversity": 0.8345464194222532
+      },
+      "combo_fixed": {
+        "fidelity": 0.9746729256122408,
+        "phase_fidelity": 0.9627161564104099,
+        "diversity": 0.796378815034513
+      },
+      "combo_no_mirror": {
+        "fidelity": 0.9746966671469838,
+        "phase_fidelity": 0.9652607163009528,
+        "diversity": 0.7994482635578014
+      }
+    },
+    "claims": {
+      "R01_bent_gated": false,
+      "R02_bent_ungated": false,
+      "R03_gated_vs_ungated": false,
+      "R04_lc0": true,
+      "R05_path_opt": true,
+      "R06_equivalence": true,
+      "R07_phase_anchor": true,
+      "R08_modulation": false,
+      "R09_mix23_replicate": true,
+      "R10_combo": true,
+      "R11_combo_vs_mix": true,
+      "R12_fragment": true
+    },
+    "best_path": 1.1,
+    "best_mod": 2.7
+  },
+  "J": {
+    "arms": {
+      "detour50": {
+        "fidelity": 0.8888725271152349,
+        "phase_fidelity": 0.8760179901027347,
+        "diversity": 0.830103168830229
+      },
+      "bent_gated": {
+        "fidelity": 0.771222793833446,
+        "phase_fidelity": 0.7547009313252587,
+        "diversity": 0.7552533521396132
+      },
+      "bent_ungated": {
+        "fidelity": 0.8723134667289744,
+        "phase_fidelity": 0.8593910614912827,
+        "diversity": 0.8210592132135262
+      },
+      "lc0": {
+        "fidelity": 0.9539042229499264,
+        "phase_fidelity": 0.9406434046784486,
+        "diversity": 0.855969770579082
+      },
+      "lc015": {
+        "fidelity": 0.9382396185145812,
+        "phase_fidelity": 0.9247689595848121,
+        "diversity": 0.861267404511797
+      },
+      "lc03": {
+        "fidelity": 0.922262165760604,
+        "phase_fidelity": 0.9088926168432406,
+        "diversity": 0.8569032178236742
+      },
+      "path0.9": {
+        "fidelity": 0.8969105410303368,
+        "phase_fidelity": 0.7269632673484768,
+        "diversity": 0.7665290246518563
+      },
+      "path1.1": {
+        "fidelity": 0.9149734584363937,
+        "phase_fidelity": 0.8469589622462348,
+        "diversity": 0.7907969596927742
+      },
+      "path1.3": {
+        "fidelity": 0.9067559382640755,
+        "phase_fidelity": 0.8918030299411065,
+        "diversity": 0.8140147665897246
+      },
+      "n1_p15": {
+        "fidelity": 0.9158383618733767,
+        "phase_fidelity": 0.8582007003925126,
+        "diversity": 0.7970555499784766
+      },
+      "n133_p1128": {
+        "fidelity": 0.915819323554153,
+        "phase_fidelity": 0.8581277430460815,
+        "diversity": 0.7973914842351331
+      },
+      "anchor_rigid": {
+        "fidelity": 0.8888725271152349,
+        "phase_fidelity": 0.617835251283785,
+        "diversity": 0.830103168830229
+      },
+      "anchor_adaptive": {
+        "fidelity": 0.9345203113521204,
+        "phase_fidelity": 0.9164798558388109,
+        "diversity": 0.8775039753219172
+      },
+      "mod0.5": {
+        "fidelity": 0.8817995129264737,
+        "phase_fidelity": 0.8680157105334647,
+        "diversity": 0.8242892437183978
+      },
+      "mod1.0": {
+        "fidelity": 0.8768621699760775,
+        "phase_fidelity": 0.8637154977588445,
+        "diversity": 0.8208129927482006
+      },
+      "mod2.7": {
+        "fidelity": 0.8919849858155463,
+        "phase_fidelity": 0.8787982393558391,
+        "diversity": 0.8429750757842744
+      },
+      "mod5.0": {
+        "fidelity": 0.8793178838062458,
+        "phase_fidelity": 0.8667563187080877,
+        "diversity": 0.8159012688065005
+      },
+      "mix23": {
+        "fidelity": 0.9001901785669287,
+        "phase_fidelity": 0.8892311167248064,
+        "diversity": 0.8333126692943997
+      },
+      "combo_fixed": {
+        "fidelity": 0.9744232256057341,
+        "phase_fidelity": 0.9533948486052485,
+        "diversity": 0.7956592601849259
+      },
+      "combo_no_mirror": {
+        "fidelity": 0.9744678654879138,
+        "phase_fidelity": 0.958136802705396,
+        "diversity": 0.7957914373281969
+      }
+    },
+    "claims": {
+      "R01_bent_gated": false,
+      "R02_bent_ungated": false,
+      "R03_gated_vs_ungated": false,
+      "R04_lc0": true,
+      "R05_path_opt": true,
+      "R06_equivalence": true,
+      "R07_phase_anchor": true,
+      "R08_modulation": false,
+      "R09_mix23_replicate": true,
+      "R10_combo": true,
+      "R11_combo_vs_mix": true,
+      "R12_fragment": true
+    },
+    "best_path": 1.1,
+    "best_mod": 2.7
+  }
+}

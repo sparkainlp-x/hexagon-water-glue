@@ -1,0 +1,110 @@
+{
+  "K": {
+    "arms": {
+      "detour50": {
+        "fidelity": 0.8905698197217746,
+        "phase_fidelity": 0.8770397877644563,
+        "diversity": 0.8280292145519208
+      },
+      "combo": {
+        "fidelity": 0.975313850105449,
+        "phase_fidelity": 0.9592633214163696,
+        "diversity": 0.7941230484821787
+      },
+      "combo_lc0": {
+        "fidelity": 0.9902679625161918,
+        "phase_fidelity": 0.9776618929707057,
+        "diversity": 0.7735293377303011
+      },
+      "combo_nomix": {
+        "fidelity": 0.9635595107516518,
+        "phase_fidelity": 0.9470813719367206,
+        "diversity": 0.8058632708469855
+      },
+      "combo_nopath": {
+        "fidelity": 0.9246542989291268,
+        "phase_fidelity": 0.9125005198680375,
+        "diversity": 0.8564143931529726
+      },
+      "combo_nolc": {
+        "fidelity": 0.9488320706281812,
+        "phase_fidelity": 0.9289569297752309,
+        "diversity": 0.7902748584463386
+      },
+      "consent_gated": {
+        "fidelity": 0.8928451775770587,
+        "phase_fidelity": 0.866916558686018,
+        "diversity": 0.8362807436644597
+      },
+      "lc0_path11": {
+        "fidelity": 0.9895344091518208,
+        "phase_fidelity": 0.9765932764756449,
+        "diversity": 0.768668067607629
+      }
+    },
+    "claims": {
+      "T01_combo_synergy": true,
+      "T02_combo_lc0": true,
+      "T03_mix_contributes": true,
+      "T04_path_contributes": true,
+      "T05_lc_contributes": true,
+      "T06_consent_gated": false,
+      "T07_lc0_path11": true,
+      "T08_diversity": true
+    }
+  },
+  "L": {
+    "arms": {
+      "detour50": {
+        "fidelity": 0.8920945739128653,
+        "phase_fidelity": 0.8810383123658783,
+        "diversity": 0.830234143632516
+      },
+      "combo": {
+        "fidelity": 0.9754096385036968,
+        "phase_fidelity": 0.9618369438878847,
+        "diversity": 0.7954529913992627
+      },
+      "combo_lc0": {
+        "fidelity": 0.9898447799030271,
+        "phase_fidelity": 0.9789530233329204,
+        "diversity": 0.77501030079946
+      },
+      "combo_nomix": {
+        "fidelity": 0.964314508393192,
+        "phase_fidelity": 0.9505438882446566,
+        "diversity": 0.8057244458484285
+      },
+      "combo_nopath": {
+        "fidelity": 0.9250887132815163,
+        "phase_fidelity": 0.9148910289083434,
+        "diversity": 0.8565606378304105
+      },
+      "combo_nolc": {
+        "fidelity": 0.949608047162015,
+        "phase_fidelity": 0.9331425605069081,
+        "diversity": 0.7911771014335747
+      },
+      "consent_gated": {
+        "fidelity": 0.8953948783357589,
+        "phase_fidelity": 0.8737657645598726,
+        "diversity": 0.8362574280926549
+      },
+      "lc0_path11": {
+        "fidelity": 0.9893758795690468,
+        "phase_fidelity": 0.9782640304415631,
+        "diversity": 0.771229908245284
+      }
+    },
+    "claims": {
+      "T01_combo_synergy": true,
+      "T02_combo_lc0": true,
+      "T03_mix_contributes": true,
+      "T04_path_contributes": true,
+      "T05_lc_contributes": true,
+      "T06_consent_gated": false,
+      "T07_lc0_path11": true,
+      "T08_diversity": true
+    }
+  }
+}
