@@ -1,0 +1,216 @@
+{
+  "C": {
+    "arms": {
+      "fixed_frac50": {
+        "fidelity": 0.908739304175864,
+        "auc": 0.88597132717979,
+        "t90": 6.78125,
+        "diversity": 0.8907088933461467,
+        "p_final": 1.1
+      },
+      "fixed_mix23": {
+        "fidelity": 0.9324071504713899,
+        "auc": 0.9100390940762261,
+        "t90": 2.6875,
+        "diversity": 0.8893588364222283,
+        "p_final": 1.1
+      },
+      "elastic_frac50": {
+        "fidelity": 0.8989758909434481,
+        "auc": 0.8737925300103688,
+        "t90": 7.5625,
+        "diversity": 0.8819034655746786,
+        "p_final": 1.1
+      },
+      "elastic_mix23_fixed": {
+        "fidelity": 0.9270045625976258,
+        "auc": 0.9039873198080419,
+        "t90": 4.09375,
+        "diversity": 0.8890891757861092,
+        "p_final": 1.1
+      },
+      "spring_frac50": {
+        "fidelity": 0.9100667861248699,
+        "auc": 0.8842867554162747,
+        "t90": 6.375,
+        "diversity": 0.8900719936551603,
+        "p_final": 1.100145670469943
+      },
+      "spring_mix23": {
+        "fidelity": 0.9329173315556376,
+        "auc": 0.9066929543542493,
+        "t90": 2.9375,
+        "diversity": 0.8913374938910323,
+        "p_final": 1.100145670469943
+      },
+      "spring_elastic_frac50": {
+        "fidelity": 0.8949736563493778,
+        "auc": 0.8735346964906257,
+        "t90": 7.40625,
+        "diversity": 0.8846637181669976,
+        "p_final": 1.100145670469943
+      },
+      "combo": {
+        "fidelity": 0.9241541435957377,
+        "auc": 0.9019643683223033,
+        "t90": 4.0,
+        "diversity": 0.8928538835820689,
+        "p_final": 1.100145670469943
+      },
+      "linear_combo": {
+        "fidelity": 0.9265606278978464,
+        "auc": 0.8993164943679244,
+        "t90": 4.4375,
+        "diversity": 0.8942045743308831,
+        "p_final": 1.1
+      },
+      "combo_stiff": {
+        "fidelity": 0.9276609099605292,
+        "auc": 0.9032391941852791,
+        "t90": 3.53125,
+        "diversity": 0.8901814066793089,
+        "p_final": 1.0999999589695346
+      },
+      "combo_soft": {
+        "fidelity": 0.9293975500305987,
+        "auc": 0.8945559050446622,
+        "t90": 3.78125,
+        "diversity": 0.8819151850861097,
+        "p_final": 1.0431145026090474
+      },
+      "std_fixed_opt": {
+        "fidelity": 0.9890997468241112,
+        "auc": 0.9726343711728226,
+        "t90": 1.34375,
+        "diversity": 0.7737085192984676,
+        "p_final": 1.1
+      },
+      "std_combo": {
+        "fidelity": 0.9896657465266526,
+        "auc": 0.9742850030247894,
+        "t90": 1.25,
+        "diversity": 0.7768306394377368,
+        "p_final": 1.100145670469943
+      }
+    },
+    "claims": {
+      "R01_true_interaction": false,
+      "R02_vs_fixed_mix23": false,
+      "R03_spring_contributes": false,
+      "R04_elastic_contributes": false,
+      "R05_mix23_main": true,
+      "R06_elastic_main": false,
+      "R07_spring_main": false,
+      "R08_combo_auc_vs_linear": false,
+      "R09_stiffness_not_critical": true,
+      "R10_std_ceiling": false
+    }
+  },
+  "D": {
+    "arms": {
+      "fixed_frac50": {
+        "fidelity": 0.9173154885310388,
+        "auc": 0.8902973191723074,
+        "t90": 5.4375,
+        "diversity": 0.8894513348370807,
+        "p_final": 1.1
+      },
+      "fixed_mix23": {
+        "fidelity": 0.9372491943539589,
+        "auc": 0.9152749747452616,
+        "t90": 2.71875,
+        "diversity": 0.8851447555008457,
+        "p_final": 1.1
+      },
+      "elastic_frac50": {
+        "fidelity": 0.9040603514572642,
+        "auc": 0.8838526363776686,
+        "t90": 6.53125,
+        "diversity": 0.8960210809587915,
+        "p_final": 1.1
+      },
+      "elastic_mix23_fixed": {
+        "fidelity": 0.9345193741919873,
+        "auc": 0.9126795953632242,
+        "t90": 2.71875,
+        "diversity": 0.8888126276755971,
+        "p_final": 1.1
+      },
+      "spring_frac50": {
+        "fidelity": 0.9173660844358664,
+        "auc": 0.8921039470295453,
+        "t90": 5.53125,
+        "diversity": 0.8885532739809237,
+        "p_final": 1.100145670469943
+      },
+      "spring_mix23": {
+        "fidelity": 0.9369217734489317,
+        "auc": 0.9148160930423577,
+        "t90": 2.59375,
+        "diversity": 0.887208800395866,
+        "p_final": 1.100145670469943
+      },
+      "spring_elastic_frac50": {
+        "fidelity": 0.9021836488663233,
+        "auc": 0.8842280203930881,
+        "t90": 5.0625,
+        "diversity": 0.8944187880936673,
+        "p_final": 1.100145670469943
+      },
+      "combo": {
+        "fidelity": 0.9347812316594034,
+        "auc": 0.9115900790749332,
+        "t90": 2.875,
+        "diversity": 0.8906814388935603,
+        "p_final": 1.100145670469943
+      },
+      "linear_combo": {
+        "fidelity": 0.9338737641883237,
+        "auc": 0.9072212384110966,
+        "t90": 3.6875,
+        "diversity": 0.8834468242427288,
+        "p_final": 1.1
+      },
+      "combo_stiff": {
+        "fidelity": 0.9350392225356784,
+        "auc": 0.9121462422968007,
+        "t90": 2.46875,
+        "diversity": 0.8864293568397998,
+        "p_final": 1.0999999589695346
+      },
+      "combo_soft": {
+        "fidelity": 0.93575169751057,
+        "auc": 0.9034634391591313,
+        "t90": 2.96875,
+        "diversity": 0.8714294080041884,
+        "p_final": 1.0431145026090474
+      },
+      "std_fixed_opt": {
+        "fidelity": 0.9894335719897506,
+        "auc": 0.9738015657736189,
+        "t90": 1.4375,
+        "diversity": 0.7723094198820063,
+        "p_final": 1.1
+      },
+      "std_combo": {
+        "fidelity": 0.9902073741768097,
+        "auc": 0.9753624702444409,
+        "t90": 1.3125,
+        "diversity": 0.7760133430170406,
+        "p_final": 1.100145670469943
+      }
+    },
+    "claims": {
+      "R01_true_interaction": false,
+      "R02_vs_fixed_mix23": false,
+      "R03_spring_contributes": false,
+      "R04_elastic_contributes": false,
+      "R05_mix23_main": true,
+      "R06_elastic_main": false,
+      "R07_spring_main": false,
+      "R08_combo_auc_vs_linear": false,
+      "R09_stiffness_not_critical": true,
+      "R10_std_ceiling": false
+    }
+  }
+}

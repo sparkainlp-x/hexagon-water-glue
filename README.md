@@ -23,6 +23,12 @@ Make-100 (all previous mechanisms rechecked): **6/20 + 6/20** strict bars, repai
 
 Scores: base **16/20 + 18/20**, repair **3/6 + 3/6**, deep **7/8 + 7/8**, tests 5/5. See [serpentine/SUMMARY.md](serpentine/SUMMARY.md) and [serpentine/SUMMARY_MAKE100.md](serpentine/SUMMARY_MAKE100.md), preregs frozen before each run.
 
+## Elasticity x geometric expansion (2026-12-31, in `elasticity-geometric/`)
+
+**DROP elasticity — gain under 0.01 everywhere.** Base **6/20 + 6/20**, repair factorial **2/10 + 2/10**, tests 5/5, breaks kept. Spring geometry expansion 0.6 to 1.1 ends at 0.989-0.991, the same as the plain fixed optimum; no interior stiffness or damping optimum. Elastic edge weights hurt the hard regime by -0.010/-0.013. Resonance forcing hurts: 0.923/0.919 vs 0.990/0.989 off-resonance. Overshoot target 2.6 is catastrophic (0.627/0.612) and elasticity does not rescue it.
+
+What carried the hard-regime signal was **mix23 detour routing**: fixed mix23 0.932/0.937 vs fixed fraction-0.50 0.909/0.917 (+0.023/+0.020 under disturbance). Mirror calibrator target accuracy is worth +0.021/+0.022; spring dynamics are not. Elasticity only revisits if a moving-optimum regime is preregistered. See [elasticity-geometric/SUMMARY.md](elasticity-geometric/SUMMARY.md).
+
 ## Honest limits
 
 Classical toy simulation only. No claim about nature, bees, water, light, gravity, quantum mechanics, brains, consciousness, or living systems. Zero external replication — that is the bottleneck, stated plainly. No DOI yet for this version.
@@ -34,6 +40,7 @@ python3 run_all.py                 # V7 both seed sets
 python3 -m pytest tests/           # V7 tests
 python3 serpentine/run_all.py      # serpentine + make-100
 python3 -m pytest serpentine/tests/
+python3 -m pytest elasticity-geometric/tests/
 ```
 
 Requires Python 3 and NumPy. Deterministic: paired seeds, same result every run.
